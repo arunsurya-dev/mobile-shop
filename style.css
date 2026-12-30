@@ -996,6 +996,7 @@ footer img:hover {
 ===================================================== */
 
 /* EXTRA SMALL MOBILE: up to 375px */
+
 @media (max-width: 375px) {
 .hero {
     padding: 25px 0;
@@ -1006,48 +1007,61 @@ footer img:hover {
     height: 180px;
     object-fit: contain;
 }
+
 .product-section, .about-section, .overview-section, .login-section { 
     padding: 28px 0;
 }
+
 .product-section h1, .about-section h1, .overview-section h2 { 
     font-size: 24px; 
 }
+
 .product-img { 
     height: 175px; 
     padding: 10px; 
 }
+
 .product-card .card-title { 
     font-size: 17px; 
 }
+
 .product-card .card-text { 
     font-size: 14px; 
 }
+
 .product-card .card-body, .form-card { 
     padding: 15px; 
 }
+
 .about-img { 
     height: 200px; 
 }
+
 .overview-img { 
     height: 170px; 
 }
+
 .about-section .lead, .overview-section .lead, .about-text, .overview-text { 
     font-size: 14px; 
     line-height: 1.65; 
 }
+
 .contact-box { 
     width: 100%; 
     padding: 14px !important; 
 }
+
 .login-section {
     padding: 20px 10px;
 }
+
 .login-container {
     display: flex;
     flex-direction: column;
     width: 100%;
     gap: 15px;
 }
+
 .login-box,
 .signup-box,
 .form-card {
@@ -1056,6 +1070,7 @@ footer img:hover {
     min-width: 0;
     padding: 15px;
 }
+
 .login-section h2 {
     font-size: 21px;
 }
@@ -1065,7 +1080,7 @@ footer img:hover {
     width: 100%;
     max-width: 100%;
 }
-}
+
 section.container { 
     padding-top: 25px; 
     padding-bottom: 30px; 
@@ -1073,90 +1088,116 @@ section.container {
 section h1 { 
     font-size: 24px; 
 }
+
 .card-body { 
     padding: 15px; 
 }
+
 .card img { 
     height: 120px; 
 }
+
 .card h3 { 
     font-size: 19px; 
 }
+
 .card h5, .card h5.text-danger { 
     font-size: 16px; 
 }
+
 .col-lg-4 h4 { 
     font-size: 20px; 
 }
+
 .input-group { 
     flex-wrap: wrap; 
     gap: 8px; 
 }
+
 .input-group input { 
     flex: 1 1 100%; 
     min-width: 0; 
     border-radius: 7px !important; 
 }
+
 .input-group .btn-warning { 
     border-radius: 7px !important; 
 }
+
 .form-card h2 { 
     font-size: 21px; 
 }
+
 .form-card .form-control { 
     width: 100%; 
 }
+
 footer { 
     text-align: center; 
     font-size: 13px; 
 }
+
 footer h5 { 
     font-size: 18px; 
 }
+
 footer .row > div { 
     width: 100%;
 }
+}
 
 /* SMALL / LARGE MOBILE: 376px - 575px */
+
 @media (min-width: 376px) and (max-width: 575px) {
 .hero {
     padding: 35px 0;
 }
+
 .hero-image {
     width: 100%;
     height: 220px;
     object-fit: contain;
 }
+
 .product-section, .about-section, .overview-section, .login-section { 
     padding: 35px 0; 
 }
+
 .product-section h1, .about-section h1, .overview-section h2 { 
     font-size: 27px; 
 }
+
 .product-img { 
     height: 200px; 
     padding: 12px; 
 }
+
 .product-card .card-title { 
     font-size: 19px; 
 }
+
 .product-card .card-text { 
     font-size: 15px; 
 }
+
 .about-img { 
     height: 240px; 
 }
+
 .overview-img { 
     height: 200px; 
 }
+
 .about-section .lead, .overview-section .lead, .about-text, .overview-text { 
     font-size: 15px; 
     line-height: 1.7; 
 }
+
 .contact-box { 
     width: 100%; 
     padding: 18px !important; 
 }
+
 .login-section {
     padding: 30px 15px;
 }
@@ -1186,41 +1227,55 @@ footer .row > div {
     width: 100%;
     max-width: 100%;
 }
+
 section.container { 
     padding-top: 35px; 
     padding-bottom: 40px; 
 }
+
 section h1 { 
-    font-size: 27px; }
+    font-size: 27px; 
+}
+
 .card img { 
     height: 160px; 
 }
+
 .card-body, .form-card { 
     padding: 20px; 
 }
+
 .form-card h2 { 
     font-size: 23px; 
 }
+
 .input-group { 
     flex-wrap: wrap; 
     gap: 8px; 
 }
+
 .input-group input { 
     flex: 1 1 100%; 
     min-width: 0; 
     border-radius: 7px !important; 
 }
+
 .input-group .btn-warning { 
     border-radius: 7px !important; 
 }
+
 footer { 
-    text-align: center; 
-    font-size: 14px; }
+text-align: center; 
+font-size: 14px; 
+}
+
 footer .row > div { 
-    width: 100%; }
+width: 100%; 
+}
 }
 
 /* TABLET: 576px - 991px */
+
 @media (min-width: 576px) and (max-width: 991px) {
 .hero {
     padding: 45px 0;
@@ -1229,25 +1284,32 @@ footer .row > div {
 .hero-image {
     height: 280px;
 }
+
 .product-section, .about-section, .overview-section, .login-section { 
     padding: 50px 0; 
 }
+
 .product-section h1, .about-section h1, .overview-section h2 { 
     font-size: 32px; 
 }
+
 .product-img { 
     height: 220px; 
     padding: 14px; 
 }
+
 .product-card .card-title { 
     font-size: 19px; 
 }
+
 .product-card .card-text { 
     font-size: 16px; 
 }
+
 .about-img { 
     height: 300px; 
 }
+
 .login-section {
     padding: 40px 20px;
 }
@@ -1277,32 +1339,43 @@ footer .row > div {
 .login-section h2 {
     font-size: 26px;
 }
+
 .overview-img { 
     height: 240px; 
 }
+
 .about-section .lead, .overview-section .lead { 
     font-size: 16px; 
 }
+
 .contact-box { 
     max-width: 560px; 
     width: 100%; 
 }
+
 .card img { 
     height: 190px; 
 }
+
 .card-body { 
     padding: 20px; 
 }
+
 .form-card { 
     padding: 24px; 
 }
+
 .form-card h2 { 
     font-size: 24px; 
 }
-footer { font-size: 15px; }
+
+footer { 
+    font-size: 15px; 
+}
 }
 
 /* LAPTOP: 992px - 1199px */
+
 @media (min-width: 992px) and (max-width: 1199px) {
 .hero {
     padding: 65px 0;
@@ -1311,12 +1384,15 @@ footer { font-size: 15px; }
 .hero-image {
     height: 330px;
 }
+
 .product-img { 
     height: 230px; 
 }
+
 .about-img { 
     height: 335px; 
 }
+
 .login-section {
     padding: 50px 20px;
 }
@@ -1340,15 +1416,19 @@ footer { font-size: 15px; }
 .form-card {
     padding: 28px;
 }
+
 .overview-img { 
     height: 255px; 
 }
+
 .card img { 
     height: 270px; 
 }
+
 .card-body { 
     padding: 21px; 
 }
+
 .form-card { 
     padding: 28px; 
 }
@@ -1359,18 +1439,23 @@ footer { font-size: 15px; }
 .hero {
     padding: 80px 0;
 }
+
 .hero-image {
     height: 380px;
 }
+
 .product-img { 
     height: 250px; 
 }
+
 .about-img { 
     height: 360px; 
 }
+
 .login-section {
     padding: 60px 20px;
 }
+
 .login-container {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1379,6 +1464,7 @@ footer { font-size: 15px; }
     margin: auto;
     gap: 30px;
 }
+
 .login-box,
 .signup-box {
     width: 100%;
@@ -1389,12 +1475,15 @@ footer { font-size: 15px; }
 .form-card {
     padding: 35px;
 }
+
 .overview-img { 
     height: 290px; 
 }
+
 .card img { 
     height: 320px; 
 }
+
 footer h5 { 
     font-size: 22px; 
 }
@@ -1409,18 +1498,22 @@ footer h5 {
 .hero-image {
     height: 420px;
 }
+
 .product-section, .about-section, .overview-section, .login-section { 
     padding: 85px 0; 
 }
+
 .product-img { 
     height: 275px; 
 }
+
 .about-img { 
     height: 410px; 
 }
+
 .login-section {
     padding: 70px 20px;
-    }
+}
 
 .login-container {
     display: grid;
@@ -1441,15 +1534,52 @@ footer h5 {
 .form-card {
     padding: 40px;
 }
+
 .overview-img { 
     height: 330px; 
 }
+
 .card img { 
     height: 350px; 
 }
+
 .form-card { 
     padding: 40px; 
 }
+}
+
+/* Stop horizontal page overflow */
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Prevent images from overflowing */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive containers */
+.container,
+.container-fluid {
+    max-width: 100%;
+}
+
+/* Prevent content overflow */
+* {
+    box-sizing: border-box;
+}
+
+/* Fix Bootstrap columns */
+.row > * {
+    min-width: 0;
+}
+
+/* Fix long text */
+h1, h2, h3, p {
+    overflow-wrap: anywhere;
 }
 
 
