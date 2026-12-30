@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-info">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">croma</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+            <li class="nav-item"><a class="nav-link" href="track order.html">Track Order</a></li>
+        </ul>
+    </div>
+</div>
+</nav>
+<main class="container py-5 flex-grow-1">
+    <div class="table-responsive">
+      <table class="table text-center align-middle">
+        <thead class="table-success">
+          <tr><th>Product</th><th>Name</th><th>Price (₹)</th><th>Quantity</th><th>Total (₹)</th><th>Action</th></tr>
+        </thead>
+        <tbody>
+
+          <tr data-price="1,20,000">
+            <td><img src="assets/pixel 11pro.jpg" width="300" alt="pixel"></td>
+            <td>Google pixel 11pro</td><td>Rs.1,20,000</td>
+            <td><input type="number" class="form-control mx-auto" style="width:80px" min="1" value="1"></td>
+            <td class="total"></td>
+            <td><button class="btn btn-danger" aria-label="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3" viewBox="0 0 16 16"><path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5"/></svg></button></td>
+          </tr>
+
+          <tr data-price="2,20,000">
+            <td><img src="assets/iphone 18.jpg" width="300" alt="iphone"></td>
+            <td>iphone 18pro</td><td>Rs. 2,20,000</td>
+            <td><input type="number" class="form-control mx-auto" style="width:80px" min="1" value="2"></td>
+            <td class="total"></td>
+            <td><button class="btn btn-danger" aria-label="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3" viewBox="0 0 16 16"><path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5"/></svg></i></button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-end">
+      <h4>Grand Total: ₹3,40,000<span id="grand"></span></h4>
+      <button class="btn btn-success mt-2">Proceed to Checkout</button>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white pt-5 pb-3">
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-4">
+                            <h5 class="fw-bold">Mobile Shop</h5>
+                            <p class="text-white-50">We create innovative digital solutions that help businesses grow.</p>
+                        </div>
+                        
+                        <div class="col-6 col-md-4">
+                            <h5 class="fw-bold">Quick Links</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-1"><a href="index.html" class="link-light text-decoration-none">Home</a></li>
+                                <li class="mb-1"><a href="about.html" class="link-light text-decoration-none">About</a></li>
+                                <li class="mb-1"><a href="contact.html" class="link-light text-decoration-none">Contact</a></li>
+                                <li class="mb-1"><a href="login.html" class="link-light text-decoration-none">Login</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="col-6 col-md-4">
+                            <h5 class="fw-bold">Contact Us</h5>
+                            <p class="mb-1 text-break">Email: <a href="mailto:info@example.com" class="link-light text-decoration-none">info@example.com</a></p>
+                            <p class="mb-1">Mobile: <a href="mob:91 9452594525" class="link-light text-decoration-none">91 9452594525</a></p>
+                        </div>
+                    </div>
+                    
+                    <hr class="border-light">
+                    <p class="text-center text-white-50 mb-0">&copy; 2026 Croma. All rights reserved</p>
+                    <div class="d-flex justify-content-center gap-5 fs-2 mt-3">
+                        <img width="24" height="24" src="https://img.icons8.com/material/24/facebook-new.png" alt="facebook-new"/>
+                        <img width="24" height="24" src="https://img.icons8.com/material/24/instagram-new--v1.png" alt="instagram-new--v1"/>
+                        <img width="24" height="24" src="https://img.icons8.com/material/24/linkedin--v1.png" alt="linkedin--v1"/>
+                    </div>
+                </div>
+            </footer>
+            
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+            </body>
+            </html>
